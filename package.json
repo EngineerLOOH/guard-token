@@ -1,0 +1,44 @@
+{
+  "name": "guard-token",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GUARD SPL Token — creation, metadata, security verification, and distribution scripts",
+  "scripts": {
+    "create-token": "npx tsx scripts/create-token.ts",
+    "create-metadata": "npx tsx scripts/create-metadata.ts",
+    "verify-token": "npx tsx scripts/verify-token.ts",
+    "distribute": "npx tsx scripts/distribute-tokens.ts",
+    "revoke": "npx tsx scripts/revoke-authorities.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@metaplex-foundation/mpl-token-metadata": "^3.1.4",
+    "@metaplex-foundation/umi": "^0.9.2",
+    "@metaplex-foundation/umi-bundle-defaults": "^0.9.2",
+    "@solana/spl-token": "^0.4.8",
+    "@solana/web3.js": "^1.95.4",
+    "arweave": "^1.15.7",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "axios": ">=1.7.9",
+    "bn.js": ">=5.2.5",
+    "ws": ">=8.18.0",
+    "form-data": ">=4.0.1",
+    "cross-fetch": ">=4.0.0",
+    "elliptic": ">=6.6.1",
+    "secp256k1": ">=5.0.1",
+    "uuid": ">=11.1.1"
+  },
+  "allowScripts": {
+    "puppeteer@25.5.0": true
+  }
+}

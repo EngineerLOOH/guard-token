@@ -1,0 +1,27 @@
+{
+  "name": "GUARD",
+  "symbol": "GUARD",
+  "description": "GUARD is a Solana Transaction Intelligence Platform utility token. Holders unlock premium trade simulation features including multi-DEX slippage ladder analysis, MEV sandwich attack detection, counterparty trade intelligence, and cross-DEX price comparison. Powering the GUARD protection ecosystem on Solana and multichain capability on the roadmap. Together, there are over 11 protection features helping users make informed decisions. GUARD! Know Before you Swap ",
+  "image": "",
+  "external_url": "https://guardapp.ca",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Utility"
+    },
+    {
+      "trait_type": "Ecosystem",
+      "value": "DeFi Security"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

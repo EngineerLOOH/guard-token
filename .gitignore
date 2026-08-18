@@ -1,0 +1,34 @@
+# Keys — NEVER commit to Git
+keys/*.json
+keys/*.key
+keys/*.pem
+keys/*.txt
+!keys/.gitkeep
+!keys/README.md
+
+# Environment
+.env
+
+# Sensitive files — NEVER commit (private keys, seed phrases, wallet info)
+SENSITIVE-FILES/
+
+# Temporary downloads
+temp-pinksale/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+target/
+dist/
+
+# Solana
+test-ledger/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
